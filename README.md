@@ -12,13 +12,16 @@ A comprehensive Power BI dashboard for managing and monitoring parking inspectio
 ## 🖼️ Screenshots
 
 ### Home Page
-![Home Page](screenshots/home-page.png)
+
+<img width="1312" height="741" alt="home-page" src="https://github.com/user-attachments/assets/0e30c98b-95fa-4dc6-9c22-a90a2eed9852" />
 
 ### Filter Selection
-![Filter Selection](screenshots/filter-selection.png)
+
+<img width="1314" height="746" alt="filter-selection" src="https://github.com/user-attachments/assets/dff8877e-b84d-4c4b-8361-c61d7db9d155" />
 
 ### Parking Review Dashboard
-![Parking Review](screenshots/parking-review.png)
+
+<img width="1315" height="744" alt="parking-review" src="https://github.com/user-attachments/assets/90d7e22b-0be2-4dff-bfb4-60339ce17b2e" />
 
 ## 🚀 Getting Started
 
